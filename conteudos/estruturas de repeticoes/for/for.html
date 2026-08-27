@@ -191,8 +191,8 @@
                                     if(numero==="")
                                     {
                                         alert("Preencha o fórmulario!!!")
-                                        numero.getElementById('tabuada').focus();
-                                        return true;
+                                        document.getElementById('tabuada').focus();
+                                        return false;
                                     }else{
 
                                         numero = parseInt(document.getElementById('tabuada').value);
