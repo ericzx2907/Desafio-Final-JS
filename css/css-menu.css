@@ -1,0 +1,86 @@
+.menu-principal{
+    position: relative;
+    display: inline-block;
+}
+.botao-principal{
+    background-color: #f5ce50;
+    color: rgb(0, 0, 0);
+    padding: 12px 20px;
+    font-size: 16px;
+    border:none;
+    cursor:pointer;
+    border-radius: 415px;
+}
+.conteudo-menu{
+    display: none;
+    position: absolute;
+    margin-top: 10px;
+    background-color: #f9f9f9;
+    min-width: 140px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border-radius: 18px;
+    z-index: 1;
+}
+.conteudo-menu a{
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+.conteudo-menu a:hover {
+    color: #279fbd;
+}
+.mostrar{
+    display: block !important;
+}
+.mostrar-submenu{
+    display: block !important;
+}
+.button-sub{
+    cursor: pointer;
+}
+.button-index{
+    cursor: pointer;
+    padding: 12px;
+}
+.conteudo-menu .submenu-condicionais{
+    display: none;
+    cursor: pointer;
+    margin-top: -22px;
+} 
+.conteudo-menu .submenu-repeticao{
+    display: none;
+    cursor: pointer;
+    margin-top: -22px;
+} 
+.conteudo-menu .submenu-array{
+    display: none;
+    cursor: pointer;
+    margin-top: -22px;
+}
+.conteudo-menu .submenu-index{
+    display: none;
+    cursor: pointer;
+    margin-top: -22px;
+}
+.button-condicional,
+.button-repeticao,
+.button-index{
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(252, 218, 218);
+    cursor: pointer;
+}
+.button-index{
+    width: 120px;
+}
+.button-array{
+    border: none;
+    padding: 12px;
+    border-radius: 15px;
+    background-color: rgb(252, 218, 218);
+    cursor: pointer;
+}
+.submenu-repeticao .fonte{
+    font-size: 200px;
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdo - while</title>
+    <link rel="stylesheet" type="text/css" href="../../../css/css-menu.css">
+    <link rel="stylesheet" type="text/css" href="../../../css/css-if.css">
+    
+</head>
+<body style="background-color: blanchedalmond;">
+
+        <h1>Estrutura-While (enquanto)</h1>
+
+        <div class="menu-principal">
+
+            <button id="botao" class="botao-principal">☰ MENU</button>
+            
+            <div id="conteudo" class="conteudo-menu">
+                    <a>
+                        <button id="botao-index" class="button-index">Homepage ▾</button>
+                        <ul id="sub-index" class="submenu-index">
+                            <a href="../../../index.html">Página Inicial</a>
+                        </ul>
+                    </a>
+                    <a>
+                            <button id="botao-condicional" class="button-condicional">Estruturas condicionais ▾</button>
+                            <ul id="sub-condicional" class="submenu-condicionais">
+                                    <a href="../../estruturas condicionais/if/if.html">If</a>
+                                    <a href="../../estruturas condicionais/switch/switch.html">Switch</a>
+                            </ul>
+                    </a>
+                    <a>
+                            <button id="botao-repeticao" class="button-repeticao">Estruturas de Repetições ▾</button>
+                            <ul id="sub-repeticao" class="submenu-repeticao">
+                                    <a href="../../estruturas de repeticoes/for/for.html">For</a>
+                                    <a href="../../estruturas de repeticoes/do while/do while.html">Do While</a>
+                                    <a href="../../estruturas de repeticoes/while/while.html">While</a>
+                            </ul>
+                    </a> 
+                    <a>
+                            <button id="botao-array" class="button-array">Arrays ▾</button>
+                            <ul id="sub-array" class="submenu-array">
+                                    <a href="../../arrays/vetores/vetor.html">Vetor</a>
+                                    <a href="../../arrays/matriz/matriz.html">Matriz</a>
+                            </ul>
+                    </a>
+            </div>
+    </div>
+
+        <div class="div-pai">
+            <div class="conceito">
+                <h2>Conceito</h2>
+                <code style="font-size: 15px;">Conceito — Estrutura While<br><br>
+
+                    O While é uma estrutura de repetição. Ele executa um bloco de código repetidamente enquanto uma condição for verdadeira,
+                    testando essa condição antes de cada execução.<br>
+                    É ideal quando você não sabe de antemão quantas vezes a repetição vai acontecer — o loop continua até que a condição deixe de ser verdadeira, seja qual for o motivo.
+                </code>
+            </div>
+            <div class="sintaxe">
+                <h2>Sintaxe</h2>
+                <code style="font-size: 15px;"><br>
+                    while (condição) {<br>
+                        // código executado enquanto a condição for verdadeira<br>
+                    }
+                    <br><br>
+                    Legenda:<br><br>
+                    While (Enquanto)
+                </code>
+
+            </div>
+            <div class="explicacao">
+                <h2>Explicação</h2>
+                <code style="font-size: 17px;"><br>
+                    O Código pede um nome de usuário repetidamente até que o valor digitado seja igual a <span style="color: red; font-size: 20px;">"Admin"</span>, liberando o acesso somente quando isso acontecer.
+                </code>
+            </div>
+            <!--Textarea que comportará o código que sera visualizado e executado-->
+
+            <div class="txtarea">
+                <center>
+
+                    <!--Formulário que conterá um componente textarea que, por sua vez
+                        permitirá inserir os códigos que serão visualizados e executados 
+                        na página.-->
+
+                    <form>
+                        <br>
+
+                        <!--Abrindo o componente textarea que, por sua vez, conterá
+                        os elementos que serão visualizados e executados na página.-->
+                        
+                        <textarea id="fonte" cols="80" rows="30">
+
+                            <!DOCTYPE html>
+                            <html lang="pt-BR">
+                                <head>
+                                    <meta charset="UTF-8">
+                                    <title>Estrutura CASO (switch() - Atividade 1)</title>
+
+                                    <style>
+                                        section{
+                                        margin-top: 0px auto;
+                                        }
+                                        .classidade{
+                                            width: 300px;
+                                            margin: 0px auto;
+                                            font-weight: bold;
+                                            margin-bottom: 10px;
+                                        }
+                                        .classidade input{
+                                            margin: 5px auto;
+                                            width: 100%;
+                                            padding: 5px 0;
+                                        }
+                                        .classidade button{
+                                            width: 30%;
+                                            margin: 0 10%;
+                                            background-color: #b1ccf5;
+                                            font-weight: bold;
+                                            font-size: 16px;
+                                        }
+                                        label{
+                                            float: left;
+                                        }
+                                        h2{
+                                            text-align: center;
+                                            margin-top: 0px;
+                                            margin-bottom: 10px;
+                                            font-size: 50px;
+                                        }
+                                        #resultado-tabuada{
+                                            display: flex;
+                                            flex-direction: column;
+                                            gap: 6px;
+                                            max-width: 300px;
+                                            margin: 20px auto 0;
+                                        }
+
+                                        .linha-tabuada{
+                                            display: flex;
+                                            justify-content: space-between;
+                                            align-items: center;
+                                            background-color: #eaf1fc;
+                                            border-left: 4px solid #b1ccf5;
+                                            border-radius: 8px;
+                                            padding: 8px 14px;
+                                            font-size: 16px;
+                                        }
+
+                                        .resultado-num{
+                                            font-weight: bold;
+                                            font-size: 20px;
+                                            color: #1a5fb4;
+                                        }
+                                    </style>
+
+                                </head>
+                                <body>
+                                    <section>
+                                        <h2>Validação de usuário</h2>
+                                        <font face="arial">
+                                            <form name="frmidade" action="#" method="get" onsubmit="return validaFormulario()">
+                                                <fieldset class="classidade">
+                                                    <br><br>
+                                                    <center><button type="submit">iniciar</button></center>
+                                                </fieldset>
+                                            </form>
+                                        </font>
+                                        <div id="resultado-tabuada"></div>
+                                    </section>
+                                </body>
+                                <script>
+                                function validaFormulario()
+                                {
+                                    let usuario_correto = "Admin"
+                                    let usuario
+                                    let saida = document.getElementById('resultado-tabuada')
+
+                                    usuario = (prompt("Digite o seu Usúario: "));
+                                    
+                                    while (usuario != usuario_correto) {
+                                    
+                                        alert("Acesso Invalido!!")
+                                        usuario = (prompt("Digite o seu Usúario: "));
+                                    }
+                                    saida.innerHTML = `
+                                                    <div class=linha-tabuada
+                                                        <span class="resultado-num">Acesso liberado!!!</span>
+                                                    </div>
+                                                    `
+                                    return false;
+                                }
+                                </script>
+                            </html>
+                            
+                        </textarea><!--Finalizando o componente textarea-->
+                        <br><br>
+
+                        
+                        <iframe id="resultado"></iframe>
+                        <br>
+                        <input type="button" value="Testar sua página" onclick="testar()"> 
+                    </form>
+                    </center>
+            </div>
+        </div>
+       
+        <script src="../../../js/if.js"></script>
+        <script src="../../../js/menu.js"></script>    
+       <script src="../../../js/submenu.js"></script>
+</body>
+<footer>Copyright &copy; Eric K. Chagas</footer>
+</html>

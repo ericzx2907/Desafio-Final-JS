@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdo - Switch</title>
+    <link rel="stylesheet" type="text/css" href="../../../css/css-menu.css">
+    <link rel="stylesheet" type="text/css" href="../../../css/css-if.css">
+</head>
+<body style="background-color: blanchedalmond;">
+
+        <h1>Estrutura-Switch (caso)</h1>
+
+        <div class="menu-principal">
+
+            <button id="botao" class="botao-principal">☰ MENU</button>
+            
+            <div id="conteudo" class="conteudo-menu">
+                    <a>
+                        <button id="botao-index" class="button-index">Homepage ▾</button>
+                        <ul id="sub-index" class="submenu-index">
+                            <a href="../../../index.html">Página Inicial</a>
+                        </ul>
+                    </a>
+                    <a>
+                            <button id="botao-condicional" class="button-condicional">Estruturas condicionais ▾</button>
+                            <ul id="sub-condicional" class="submenu-condicionais">
+                                    <a href="../if/if.html">If</a>
+                                    <a href="switch.html">Switch</a>
+                            </ul>
+                    </a>
+                    <a>
+                            <button id="botao-repeticao" class="button-repeticao">Estruturas de Repetições ▾</button>
+                            <ul id="sub-repeticao" class="submenu-repeticao">
+                                    <a href="../../estruturas de repeticoes/for/for.html">For</a>
+                                    <a href="../../estruturas de repeticoes/do while/do while.html">Do While</a>
+                                    <a href="../../estruturas de repeticoes/while/while.html">While</a>
+                            </ul>
+                    </a> 
+                    <a>
+                            <button id="botao-array" class="button-array">Arrays ▾</button>
+                            <ul id="sub-array" class="submenu-array">
+                                    <a href="../../arrays/vetores/vetor.html">Vetor</a>
+                                    <a href="../../arrays/matriz/matriz.html">Matriz</a>
+                            </ul>
+                    </a>
+            </div>
+    </div>
+
+        <div class="div-pai">
+            <div class="conceito">
+                <h2>Conceito</h2>
+                <code style="font-size: 15px;">Estrutura Switch — o básico<br><br>
+
+                    O switch é outra estrutura condicional, assim como o if.<br>
+                    A diferença é que ele foi feito especificamente para comparar um mesmo valor contra várias opções possíveis, de forma mais organizada do que empilhar vários else if seguidos.<br>
+                    É como escolher em um menu de opções — "dependendo do número escolhido, faça uma coisa diferente".<br>
+                    O switch recebe um valor (a "pergunta") e vai comparando esse valor com cada case (as "respostas possíveis"), até encontrar uma que combine..
+                </code>
+            </div>
+            <div class="sintaxe">
+                <h2>Sintaxe</h2>
+                <code style="font-size: 15px;"><br>
+                    switch (expressão) {<br>
+                        case valor1:<br>
+                            // código executado se expressão === valor1<br>
+                            break;<br>
+                        case valor2:<br>
+                            // código executado se expressão === valor2<br>
+                            break;<br>
+                        default:<br>
+                            // código executado se nenhum case bateu<br>
+                    }
+                    <br><br>
+                    Legenda:<br><br>
+                    Switch (Caso)
+                </code>
+
+            </div>
+            <div class="explicacao">
+                <h2>Explicação</h2>
+                <code style="font-size: 17px;"><br>
+                    O código mostra um formulário onde o usuário digita uma idade, e ao clicar em <span style="color: red; font-size: 20px;">"Enviar"</span>, o programa classifica essa idade em Bebê, Criança, Adolescente ou Adulto.
+                    O if inicial verifica se o campo está vazio. <span style="color: red; font-size: 20px;">Se sim</span>, mostra um alerta e interrompe a função.
+                    No else, o valor é convertido para número e entra o switch(true), onde cada case é uma condição (faixa de idade), testada até encontrar uma verdadeira.
+                    Cada case exibe um alerta com a classificação correspondente e usa return false para encerrar a função, tornando o break seguinte desnecessário.
+                    O default cobre qualquer idade que não se encaixe nas faixas definidas, classificando como <span style="color: rgb(255, 0, 0); font-size: 20px;">"Adulto"</span>.
+                </code>
+            </div>
+            <!--Textarea que comportará o código que sera visualizado e executado-->
+
+            <div class="txtarea">
+                <center>
+
+                    <!--Formulário que conterá um componente textarea que, por sua vez
+                        permitirá inserir os códigos que serão visualizados e executados 
+                        na página.-->
+
+                    <form>
+                        <br>
+
+                        <!--Abrindo o componente textarea que, por sua vez, conterá
+                        os elementos que serão visualizados e executados na página.-->
+                        
+                        <textarea id="fonte" cols="80" rows="30">
+
+                            <!DOCTYPE html>
+                            <html lang="pt-BR">
+                                <head>
+                                    <meta charset="UTF-8">
+                                    <title>Estrutura CASO (switch() - Atividade 1)</title>
+
+                                    <style>
+                                        section{
+                                        margin-top: 0px auto;
+                                        }
+                                        .classidade{
+                                            width: 300px;
+                                            margin: 0px auto;
+                                            font-weight: bold;
+                                            margin-bottom: 10px;
+                                        }
+                                        .classidade input{
+                                            margin: 5px auto;
+                                            width: 100%;
+                                            padding: 5px 0;
+                                        }
+                                        .classidade button{
+                                            width: 30%;
+                                            margin: 0 10%;
+                                            background-color: #b1ccf5;
+                                            font-weight: bold;
+                                            font-size: 16px;
+                                        }
+                                        label{
+                                            float: left;
+                                        }
+                                        h2{
+                                            text-align: center;
+                                            margin-top: 0px;
+                                            margin-bottom: 10px;
+                                            font-size: 50px;
+                                        }
+                                    </style>
+
+                                </head>
+                                <body>
+                                    <section>
+                                        <h2>Classficatoria de idade</h2>
+                                        <font face="arial">
+                                            <form name="frmidade" action="#" method="get" onsubmit="return validaFormulario()">
+                                                <fieldset class="classidade">
+                                                    <legend>Entrada de dados</legend>
+                                                    <br>
+                                                    <label for="idade">Informe a idade: </label>
+                                                    <input type="text" name="txtidade" id="idade"><br>
+                                                    <br>
+                                                    <button type="reset">Limpar</button><button type="submit">Enviar</button>
+                                                </fieldset>
+                                            </form>
+                                        </font>
+                                    </section>
+                                </body>
+                                <script>
+                                function validaFormulario()
+                                {
+                                    let idade = document.getElementById('idade').value;
+
+                                    if(idade==="")
+                                    {
+                                        alert("Preencha o campo do Formulario");
+                                        document.getElementById('idade').focus();
+                                        return false;
+
+                                    }else{
+
+                                            idade = parseInt(document.getElementById('idade').value);
+
+                                            switch(true)
+                                            {
+                                                case (idade >= 0 && idade <4):
+                                                        alert("Bebê")
+                                                        console.log("Bebê")
+                                                        return false
+                                                break
+
+                                                case (idade >=5 && idade <11):
+                                                        alert("Criança")
+                                                        console.log("Criança")
+                                                        return false
+                                                break
+
+                                                case (idade >=11 && idade <18):
+                                                        alert("Adolescente")
+                                                        console.log("Adolescente")
+                                                        return false
+                                                break
+
+                                                default:
+                                                        alert("Adulto")
+                                                        console.log("Adulto")
+                                                        return false
+                                                break
+                                            }
+                                    }
+                                }
+                                </script>
+                            </html>
+                            
+                        </textarea><!--Finalizando o componente textarea-->
+                        <br><br>
+
+                        
+                        <iframe id="resultado"></iframe>
+                        <br>
+                        <input type="button" value="Testar sua página" onclick="testar()"> 
+                    </form>
+                    </center>
+            </div>
+        </div>
+       
+        <script src="../../../js/if.js"></script>
+        <script src="../../../js/menu.js"></script>    
+       <script src="../../../js/submenu.js"></script>
+</body>
+<footer>Copyright &copy; Eric K. Chagas</footer>
+</html>

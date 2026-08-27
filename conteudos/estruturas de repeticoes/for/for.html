@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdo - FOR</title>
+    <link rel="stylesheet" type="text/css" href="../../../css/css-menu.css">
+    <link rel="stylesheet" type="text/css" href="../../../css/css-if.css">
+    
+</head>
+<body style="background-color: blanchedalmond;">
+
+        <h1>Estrutura-FOR (para-faça)</h1>
+
+        <div class="menu-principal">
+
+            <button id="botao" class="botao-principal">☰ MENU</button>
+            
+            <div id="conteudo" class="conteudo-menu">
+                    <a>
+                        <button id="botao-index" class="button-index">Homepage ▾</button>
+                        <ul id="sub-index" class="submenu-index">
+                            <a href="../../../index.html">Página Inicial</a>
+                        </ul>
+                    </a>
+                    <a>
+                            <button id="botao-condicional" class="button-condicional">Estruturas condicionais ▾</button>
+                            <ul id="sub-condicional" class="submenu-condicionais">
+                                    <a href="../../estruturas condicionais/if/if.html">If</a>
+                                    <a href="../../estruturas condicionais/switch/switch.html">Switch</a>
+                            </ul>
+                    </a>
+                    <a>
+                            <button id="botao-repeticao" class="button-repeticao">Estruturas de Repetições ▾</button>
+                            <ul id="sub-repeticao" class="submenu-repeticao">
+                                    <a href="for.html">For</a>
+                                    <a href="../../estruturas de repeticoes/do while/do while.html">Do While</a>
+                                    <a href="../../estruturas de repeticoes/while/while.html">While</a>
+                            </ul>
+                    </a> 
+                    <a>
+                            <button id="botao-array" class="button-array">Arrays ▾</button>
+                            <ul id="sub-array" class="submenu-array">
+                                    <a href="../../arrays/vetores/vetor.html">Vetor</a>
+                                    <a href="../../arrays/matriz/matriz.html">Matriz</a>
+                            </ul>
+                    </a>
+            </div>
+    </div>
+
+        <div class="div-pai">
+            <div class="conceito">
+                <h2>Conceito</h2>
+                <code style="font-size: 15px;">Conceito — Estrutura FOR<br><br>
+
+                    O For é uma estrutura de repetição. Ele serve para executar um mesmo bloco de código várias vezes, sem precisar escrever o mesmo trecho repetidamente.<br>
+                    É ideal quando você já sabe quantas vezes a repetição deve acontecer.<br><br>
+
+                    O For controla três coisas de uma vez: onde começar, até quando repetir, e como avançar a cada volta.<br>
+                </code>
+            </div>
+            <div class="sintaxe">
+                <h2>Sintaxe</h2>
+                <code style="font-size: 15px;"><br>
+                    for (inicialização; condição; incremento){<br>
+                        // código executado a cada repetição<br>
+                    }
+                    <br><br>
+                    Legenda:<br><br>
+                    For (Para-faça)
+                </code>
+
+            </div>
+            <div class="explicacao">
+                <h2>Explicação</h2>
+                <code style="font-size: 17px;"><br>
+                    O código pega um número digitado pelo usuário e mostra na tela a tabuada completa desse número, de 1 até 10.<Br><BR>
+                    Principais pontos:<br><br>
+                    Primeiro, verifica se o campo foi deixado vazio. Se sim, mostra um alerta pedindo para preencher.<br>
+                    Se o campo tem algum valor, o número digitado é convertido em número inteiro, para poder fazer contas com ele.<br>
+                    Um for repete o cálculo 10 vezes seguidas — a cada repetição, multiplica o número digitado por um valor de 1 a 10.<br>
+                    Cada resultado da multiplicação é acrescentado na tela, formando a tabuada completa, linha por linha, dentro de uma "caixinha" estilizada.<br>
+                </code>
+            </div>
+            <!--Textarea que comportará o código que sera visualizado e executado-->
+
+            <div class="txtarea">
+                <center>
+
+                    <!--Formulário que conterá um componente textarea que, por sua vez
+                        permitirá inserir os códigos que serão visualizados e executados 
+                        na página.-->
+
+                    <form>
+                        <br>
+
+                        <!--Abrindo o componente textarea que, por sua vez, conterá
+                        os elementos que serão visualizados e executados na página.-->
+                        
+                        <textarea id="fonte" cols="80" rows="30">
+
+                            <!DOCTYPE html>
+                            <html lang="pt-BR">
+                                <head>
+                                    <meta charset="UTF-8">
+                                    <title>Estrutura CASO (switch() - Atividade 1)</title>
+
+                                    <style>
+                                        section{
+                                        margin-top: 0px auto;
+                                        }
+                                        .classidade{
+                                            width: 300px;
+                                            margin: 0px auto;
+                                            font-weight: bold;
+                                            margin-bottom: 10px;
+                                        }
+                                        .classidade input{
+                                            margin: 5px auto;
+                                            width: 100%;
+                                            padding: 5px 0;
+                                        }
+                                        .classidade button{
+                                            width: 30%;
+                                            margin: 0 10%;
+                                            background-color: #b1ccf5;
+                                            font-weight: bold;
+                                            font-size: 16px;
+                                        }
+                                        label{
+                                            float: left;
+                                        }
+                                        h2{
+                                            text-align: center;
+                                            margin-top: 0px;
+                                            margin-bottom: 10px;
+                                            font-size: 50px;
+                                        }
+                                        #resultado-tabuada{
+                                            display: flex;
+                                            flex-direction: column;
+                                            gap: 6px;
+                                            max-width: 300px;
+                                            margin: 20px auto 0;
+                                        }
+
+                                        .linha-tabuada{
+                                            display: flex;
+                                            justify-content: space-between;
+                                            align-items: center;
+                                            background-color: #eaf1fc;
+                                            border-left: 4px solid #b1ccf5;
+                                            border-radius: 8px;
+                                            padding: 8px 14px;
+                                            font-size: 16px;
+                                        }
+
+                                        .resultado-num{
+                                            font-weight: bold;
+                                            font-size: 18px;
+                                            color: #1a5fb4;
+                                        }
+                                    </style>
+
+                                </head>
+                                <body>
+                                    <section>
+                                        <h2>TABUADA</h2>
+                                        <font face="arial">
+                                            <form name="frmidade" action="#" method="get" onsubmit="return validaFormulario()">
+                                                <fieldset class="classidade">
+                                                    <legend>Entrada de dados</legend>
+                                                    <br>
+                                                    <label for="idade">Digite um número: </label>
+                                                    <input type="text" name="txttabuada" id="tabuada"><br>
+                                                    <br>
+                                                    <button type="reset">Limpar</button><button type="submit">Enviar</button>
+                                                </fieldset>
+                                            </form>
+                                        </font>
+                                        <div id="resultado-tabuada"></div>
+                                    </section>
+                                </body>
+                                <script>
+                                function validaFormulario()
+                                {
+                                    let numero = document.getElementById('tabuada').value;
+                                    let resultado;
+                                    let saida = document.getElementById('resultado-tabuada');
+
+                                    if(numero==="")
+                                    {
+                                        alert("Preencha o fórmulario!!!")
+                                        numero.getElementById('tabuada').focus();
+                                        return true;
+                                    }else{
+
+                                        numero = parseInt(document.getElementById('tabuada').value);
+                                        saida.innerHTML=""
+
+                                        saida.innerHTML="Resultado:"
+                                        for(let i=1; i<=10; i++)
+                                        {
+                                            
+                                            resultado = numero*i
+                                            saida.innerHTML +=  `
+                                                                    <div class="linha-tabuada">
+                                                                        <span>${numero} × ${i} =</span>
+                                                                        <span class="resultado-num">${resultado}</span>
+                                                                    </div>
+                                                                `
+                                        }
+                                        return false;
+                                    }
+                                }
+                                </script>
+                            </html>
+                            
+                        </textarea><!--Finalizando o componente textarea-->
+                        <br><br>
+
+                        
+                        <iframe id="resultado"></iframe>
+                        <br>
+                        <input type="button" value="Testar sua página" onclick="testar()"> 
+                    </form>
+                    </center>
+            </div>
+        </div>
+       
+        <script src="../../../js/if.js"></script>
+        <script src="../../../js/menu.js"></script>    
+       <script src="../../../js/submenu.js"></script>
+</body>
+<footer>Copyright &copy; Eric K. Chagas</footer>
+</html>

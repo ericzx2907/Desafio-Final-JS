@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdo - IF</title>
+    <link rel="stylesheet" type="text/css" href="../../../css/css-menu.css">
+    <link rel="stylesheet" type="text/css" href="../../../css/css-if.css">
+</head>
+<body style="background-color: blanchedalmond;">
+
+        <h1>Estrutura-IF (se)</h1>
+
+        <div class="menu-principal">
+
+            <button id="botao" class="botao-principal">☰ MENU</button>
+            
+            <div id="conteudo" class="conteudo-menu">
+                    <a>
+                        <button id="botao-index" class="button-index">Homepage ▾</button>
+                        <ul id="sub-index" class="submenu-index">
+                            <a href="../../../index.html">Página Inicial</a>
+                        </ul>
+                    </a>
+                    <a>
+                            <button id="botao-condicional" class="button-condicional">Estruturas condicionais ▾</button>
+                            <ul id="sub-condicional" class="submenu-condicionais">
+                                    <a href="if.html">If</a>
+                                    <a href="../switch/switch.html">Switch</a>
+                            </ul>
+                    </a>
+                    <a>
+                            <button id="botao-repeticao" class="button-repeticao">Estruturas de Repetições ▾</button>
+                            <ul id="sub-repeticao" class="submenu-repeticao">
+                                    <a href="../../estruturas de repeticoes/for/for.html">For</a>
+                                    <a href="../../estruturas de repeticoes/do while/do while.html">Do While</a>
+                                    <a href="../../estruturas de repeticoes/while/while.html">While</a>
+                            </ul>
+                    </a> 
+                    <a>
+                            <button id="botao-array" class="button-array">Arrays ▾</button>
+                            <ul id="sub-array" class="submenu-array">
+                                    <a href="../../arrays/vetores/vetor.html">Vetor</a>
+                                    <a href="../../arrays/matriz/matriz.html">Matriz</a>
+                            </ul>
+                    </a>
+            </div>
+    </div>
+
+        <div class="div-pai">
+            <div class="conceito">
+                <h2>Conceito</h2>
+                <code style="font-size: 15px;">Estrutura IF — o básico<br><br>
+
+                    O if (em português, "se") é uma estrutura condicional. Ele serve para o código tomar decisões: <br>"se uma condição for verdadeira, faça algo; senão, faça outra coisa".<br>
+
+                    É como decidir na vida real — "se estiver chovendo, eu levo guarda-chuva". O if é essa lógica.<br><br>
+
+                    Como funciona?<br><br>
+
+                    A condição dentro do if sempre resulta em verdadeiro ou falso. Se for verdadeira, o bloco de código dentro dele é executado. 
+                    Se for falsa, o programa simplesmente pula esse bloco e segue em frente.<br><br>
+
+                    É possível complementar com um else ("senão"), que define o que acontece quando a condição não é verdadeira.<br>
+                    E, quando existem várias possibilidades diferentes, é possível encadear várias condições usando else if, testadas sempre na ordem em que aparecem no código, de cima para baixo. 
+                    Assim que uma condição é verdadeira, aquele bloco é executado e o restante das verificações é ignorado.
+                </code>
+            </div>
+            <div class="sintaxe">
+                <h2>Sintaxe</h2>
+                <code style="font-size: 15px;"><br>
+                    if (condição) {<br>
+                        // código executado se a condição for verdadeira<br>
+                    } else if (outra condição) {<br>
+                        // código executado se a condição acima for falsa, mas essa for verdadeira<br>
+                    } else {<br>
+                        // código executado se nenhuma condição acima for verdadeira<br>
+                    }
+                    <br><br>
+                    Legenda:<br>IF (Se)<br>
+                             Else if (Senao Se)<br>
+                             Else (Senao)
+                </code>
+
+            </div>
+            <div class="explicacao">
+                <h2>Explicação</h2>
+                <code style="font-size: 17px;"><br>
+                    O Código mostra um formulário onde o usuário irá digita um número, e ao clicar em <span style="color: red; font-size: 20px;">"Enviar"</span>, calcula e exibe na tela a tabuada desse número, de 1 a 10.<br>
+                    O <span style="color: red; font-size: 20px;">If</span> verifica se o campo foi deixado vazio. Se sim, mostra um alerta e interrompe o processo. Se não, segue para o else, onde o cálculo acontece.<br>
+                    Os dois blocos terminam com return false, o que impede a página de recarregar ao enviar o formulário.<br>
+                    Dentro do else, o valor digitado é convertido de texto para número, e um laço for percorre de <span style="color: red; font-size: 20px;">1 ao 10</span>, calculando e exibindo cada linha da tabuada na tela.
+                </code>
+            </div>
+            <!--Textarea que comportará o código que sera visualizado e executado-->
+
+            <div class="txtarea">
+                <center>
+
+                    <!--Formulário que conterá um componente textarea que, por sua vez
+                        permitirá inserir os códigos que serão visualizados e executados 
+                        na página.-->
+
+                    <form>
+                        <br>
+
+                        <!--Abrindo o componente textarea que, por sua vez, conterá
+                        os elementos que serão visualizados e executados na página.-->
+                        
+                        <textarea id="fonte" cols="80" rows="30">
+
+                            <!DOCTYPE html>
+                            <html lang="pt-BR">
+                                <head>
+
+                                    <meta charset="UTF-8">
+                                    <title>Estrutura IF JavaSript</title>
+                                    <link rel="stylesheet" type="text/css" href="css/config.css">
+                                    <script src="js/validação.js"></script>
+
+                                    <style>
+                                        section{
+
+                                        margin-top: 0px auto;
+
+                                        }
+                                        .cadinteiro{
+
+                                            width: 300px;
+                                            margin: 0px auto;
+                                            font-weight: bold;
+                                            margin-bottom: 10px;
+
+                                        }
+                                        .cadinteiro input{
+
+                                                margin: 5px auto;
+                                                width: 100%;
+                                                padding: 5px 0;
+
+                                        }
+                                        .cadinteiro button{
+
+                                                width: 30%;
+                                                margin: 0 10%;
+                                                background-color: #b1ccf5;
+                                                font-weight: bold;
+                                                font-size: 16px;
+
+                                        }
+                                        label{
+
+                                        float:left;
+
+                                        }
+                                        h2{
+
+                                        text-align: center;
+                                        margin-top: 0px;
+                                        margin-bottom: 10px;
+                                        font-size: 50px;
+
+                                        }
+                                    </style>
+                                </head>
+                                <body>
+
+                                    <section>
+                                                <h2>Atividade - Par ou Ímpar</h2>
+                                                <font face="arial">
+
+                                                    <form name="frmtstinteiro" action="#" method="get" onsubmit="return validaFormulario()">
+
+                                                        <fieldset class="cadinteiro">
+
+                                                            <legend>Digite um número Inteiro</legend>
+                                                            <br>
+                                                            <label for="numero">Número: </label>
+                                                            <input type="text" name="txtnumero" id="numero">
+                                                            <br>
+                                                            <button type="submit">Enviar</button><button type="reset">Limpar</button>
+
+                                                        </fieldset>
+
+                                                    </form>
+
+                                                </font>
+
+
+                                    </section>
+                                    
+                                </body>
+                                <script>
+                                    function validaFormulario()
+                                    {
+
+                                        let numero = document.getElementById('numero').value;
+
+                                        if(numero === "")
+                                        {
+                                            alert("Preencha o campo número");
+                                            document.frmtstinteiro.txtnumero.focus()
+                                            return false;
+                                        }else
+                                        {
+                                            let numerov=parseInt(numero)   
+                                            if(numerov % 2 == 0)
+                                            {
+                                                alert(`O número ${numerov} é par`);
+                                            }else
+                                            {
+                                                alert(`O número ${numerov} é impar`)
+                                            }
+                                        }
+                                        return false;
+                                    }
+                                </script>
+                            </html>
+                            
+                        </textarea><!--Finalizando o componente textarea-->
+                        <br><br>
+
+                        
+                        <iframe id="resultado"></iframe>
+                        <br>
+                        <input type="button" value="Testar sua página" onclick="testar()"> 
+                    </form>
+                    </center>
+            </div>
+        </div>
+       
+        <script src="../../../js/if.js"></script>
+        <script src="../../../js/menu.js"></script>    
+       <script src="../../../js/submenu.js"></script>
+</body>
+<footer>Copyright &copy; Eric K. Chagas</footer>
+</html>

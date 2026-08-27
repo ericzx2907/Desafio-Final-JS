@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdo - Do while</title>
+    <link rel="stylesheet" type="text/css" href="../../../css/css-menu.css">
+    <link rel="stylesheet" type="text/css" href="../../../css/css-if.css">
+    
+</head>
+<body style="background-color: blanchedalmond;">
+
+        <h1>Estrutura-Do while (faça-enquanto)</h1>
+
+        <div class="menu-principal">
+
+            <button id="botao" class="botao-principal">☰ MENU</button>
+            
+            <div id="conteudo" class="conteudo-menu">
+                    <a>
+                        <button id="botao-index" class="button-index">Homepage ▾</button>
+                        <ul id="sub-index" class="submenu-index">
+                            <a href="../../../index.html">Página Inicial</a>
+                        </ul>
+                    </a>
+                    <a>
+                            <button id="botao-condicional" class="button-condicional">Estruturas condicionais ▾</button>
+                            <ul id="sub-condicional" class="submenu-condicionais">
+                                    <a href="../../estruturas condicionais/if/if.html">If</a>
+                                    <a href="../../estruturas condicionais/switch/switch.html">Switch</a>
+                            </ul>
+                    </a>
+                    <a>
+                            <button id="botao-repeticao" class="button-repeticao">Estruturas de Repetições ▾</button>
+                            <ul id="sub-repeticao" class="submenu-repeticao">
+                                    <a href="../../estruturas de repeticoes/for/for.html">For</a>
+                                    <a href="../../estruturas de repeticoes/do while/do while.html">Do While</a>
+                                    <a href="../../estruturas de repeticoes/while/while.html">While</a>
+                            </ul>
+                    </a> 
+                    <a>
+                            <button id="botao-array" class="button-array">Arrays ▾</button>
+                            <ul id="sub-array" class="submenu-array">
+                                    <a href="../../arrays/vetores/vetor.html">Vetor</a>
+                                    <a href="../../arrays/matriz/matriz.html">Matriz</a>
+                            </ul>
+                    </a>
+            </div>
+    </div>
+
+        <div class="div-pai">
+            <div class="conceito">
+                <h2>Conceito</h2>
+                <code style="font-size: 15px;">Conceito — Estrutura Do While<br><br>
+
+                O Do while é uma estrutura de repetição, parecida com o while.<br>
+                A diferença principal é que, no do while, o código dentro do loop é executado pelo menos uma vez, antes mesmo de a condição ser testada.<br>
+
+                É ideal quando você precisa garantir que uma ação aconteça no mínimo uma vez, 
+                independente de qualquer condição — por exemplo, pedir uma informação ao usuário e só voltar a perguntar se o valor não for válido.<br>
+                </code>
+            </div>
+            <div class="sintaxe">
+                <h2>Sintaxe</h2>
+                <code style="font-size: 15px;"><br>
+                    do {<br>
+                        // código executado pelo menos uma vez<br>
+                    } while (condição);<br>
+                    <br><br>
+                    Legenda:<br><br>
+                    Do while (Faça-Enquanto)
+                </code>
+
+            </div>
+            <div class="explicacao">
+                <h2>Explicação</h2>
+                <code style="font-size: 17px;"><br>
+                    O código pede números ao usuário, um de cada vez, e diz para o usuário que se ele colocar 0 o sistema encerra,<br>
+                    mas se digitar quais quer outro número <span style="color: red; font-size: 20px;">≠ de 0</span> o sistema ira continuar e fara a soma de todos eles e mostra o resultado final na tela.
+                </code>
+            </div>
+            <!--Textarea que comportará o código que sera visualizado e executado-->
+
+            <div class="txtarea">
+                <center>
+
+                    <!--Formulário que conterá um componente textarea que, por sua vez
+                        permitirá inserir os códigos que serão visualizados e executados 
+                        na página.-->
+
+                    <form>
+                        <br>
+
+                        <!--Abrindo o componente textarea que, por sua vez, conterá
+                        os elementos que serão visualizados e executados na página.-->
+                        
+                        <textarea id="fonte" cols="80" rows="30">
+
+                            <!DOCTYPE html>
+                            <html lang="pt-BR">
+                                <head>
+                                    <meta charset="UTF-8">
+                                    <title>Estrutura CASO (switch() - Atividade 1)</title>
+
+                                    <style>
+                                        section{
+                                        margin-top: 0px auto;
+                                        }
+                                        .classidade{
+                                            width: 300px;
+                                            margin: 0px auto;
+                                            font-weight: bold;
+                                            margin-bottom: 10px;
+                                        }
+                                        .classidade input{
+                                            margin: 5px auto;
+                                            width: 100%;
+                                            padding: 5px 0;
+                                        }
+                                        .classidade button{
+                                            width: 30%;
+                                            margin: 0 10%;
+                                            background-color: #b1ccf5;
+                                            font-weight: bold;
+                                            font-size: 16px;
+                                        }
+                                        label{
+                                            float: left;
+                                        }
+                                        h2{
+                                            text-align: center;
+                                            margin-top: 0px;
+                                            margin-bottom: 10px;
+                                            font-size: 50px;
+                                        }
+                                        #resultado-tabuada{
+                                            display: flex;
+                                            flex-direction: column;
+                                            gap: 6px;
+                                            max-width: 300px;
+                                            margin: 20px auto 0;
+                                        }
+
+                                        .linha-tabuada{
+                                            display: flex;
+                                            justify-content: space-between;
+                                            align-items: center;
+                                            background-color: #eaf1fc;
+                                            border-left: 4px solid #b1ccf5;
+                                            border-radius: 8px;
+                                            padding: 8px 14px;
+                                            font-size: 16px;
+                                        }
+
+                                        .resultado-num{
+                                            font-weight: bold;
+                                            font-size: 20px;
+                                            color: #1a5fb4;
+                                        }
+                                    </style>
+
+                                </head>
+                                <body>
+                                    <section>
+                                        <h2>Somatoria de numero</h2>
+                                        <font face="arial">
+                                            <form name="frmidade" action="#" method="get" onsubmit="return validaFormulario()">
+                                                <fieldset class="classidade">
+                                                    <br><br>
+                                                    <center><button type="submit">iniciar</button></center>
+                                                </fieldset>
+                                            </form>
+                                        </font>
+                                        <div id="resultado-tabuada"></div>
+                                    </section>
+                                </body>
+                                <script>
+                                function validaFormulario()
+                                {
+                                    somatoria = 0;
+                                    let saida = document.getElementById('resultado-tabuada');
+
+                                    do {
+
+                                        numero = parseInt(prompt("Digite o número"));
+                                        console.log("O número informado é: "+numero);
+                                        somatoria += numero;
+
+                                        resposta = parseInt(prompt("Para sair digite o número 0 ou outro para continuar: "));
+
+                                    } while (resposta!=0);
+                                    
+                                    saida.innerHTML = `
+                                                    <div class=linha-tabuada>
+                                                        <span>A somatória dos número é:</span>
+                                                        <span class="resultado-num">${somatoria}</span>
+                                                    </div>
+                                                    `
+                                    return false
+                                    
+                                }
+                                </script>
+                            </html>
+                            
+                        </textarea><!--Finalizando o componente textarea-->
+                        <br><br>
+
+                        
+                        <iframe id="resultado"></iframe>
+                        <br>
+                        <input type="button" value="Testar sua página" onclick="testar()"> 
+                    </form>
+                    </center>
+            </div>
+        </div>
+       
+        <script src="../../../js/if.js"></script>
+        <script src="../../../js/menu.js"></script>    
+       <script src="../../../js/submenu.js"></script>
+</body>
+<footer>Copyright &copy; Eric K. Chagas</footer>
+</html>

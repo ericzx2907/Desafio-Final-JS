@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdo - Arrays</title>
+    <link rel="stylesheet" type="text/css" href="../../../css/css-menu.css">
+    <link rel="stylesheet" type="text/css" href="../../../css/css-if.css">
+    
+</head>
+<body style="background-color: blanchedalmond;">
+
+        <h1>Arrays (vetores)</h1>
+
+        <div class="menu-principal">
+
+            <button id="botao" class="botao-principal">☰ MENU</button>
+            
+            <div id="conteudo" class="conteudo-menu">
+                    <a>
+                        <button id="botao-index" class="button-index">Homepage ▾</button>
+                        <ul id="sub-index" class="submenu-index">
+                            <a href="../../../index.html">Página Inicial</a>
+                        </ul>
+                    </a>
+                    <a>
+                            <button id="botao-condicional" class="button-condicional">Estruturas condicionais ▾</button>
+                            <ul id="sub-condicional" class="submenu-condicionais">
+                                    <a href="../../estruturas condicionais/if/if.html">If</a>
+                                    <a href="../../estruturas condicionais/switch/switch.html">Switch</a>
+                            </ul>
+                    </a>
+                    <a>
+                            <button id="botao-repeticao" class="button-repeticao">Estruturas de Repetições ▾</button>
+                            <ul id="sub-repeticao" class="submenu-repeticao">
+                                    <a href="../../estruturas de repeticoes/for/for.html">For</a>
+                                    <a href="../../estruturas de repeticoes/do while/do while.html">Do While</a>
+                                    <a href="../../estruturas de repeticoes/while/while.html">While</a>
+                            </ul>
+                    </a> 
+                    <a>
+                            <button id="botao-array" class="button-array">Arrays ▾</button>
+                            <ul id="sub-array" class="submenu-array">
+                                    <a href="../../arrays/vetores/vetor.html">Vetor</a>
+                                    <a href="../../arrays/matriz/matriz.html">Matriz</a>
+                            </ul>
+                    </a>
+            </div>
+    </div>
+
+        <div class="div-pai">
+            <div class="conceito">
+                <h2>Conceito</h2>
+                <code style="font-size: 15px;">Conceito — Arrays Vetores<br><br>
+                    Um vetor (ou array) é uma estrutura que permite guardar vários valores dentro de uma única variável, 
+                    ao invés de criar uma variável separada para cada dado.<br><br>
+                    É como uma "lista numerada" — cada valor ocupa uma posição (chamada de índice), começando sempre do zero.<br>
+                    Isso facilita muito quando você precisa trabalhar com vários dados do mesmo tipo, como uma lista de notas, nomes ou números.
+                </code>
+            </div>
+            <div class="sintaxe">
+                <h2>Sintaxe</h2>
+                <code style="font-size: 15px;"><br>
+                    let vetor = [];                       // vetor vazio<br>
+                    let vetor = [10, 20, 30];             // vetor já com valores<br><br>
+
+                    vetor[0];                             // acessa o primeiro valor (10)<br>
+                    vetor[1] = 99;                        // altera o valor da posição 1<br>
+                    vetor.length;                         // retorna o tamanho do vetor<br>
+                    <br><br>
+                    Legenda:<br><br>
+                    Array unidimensional (Vetor)
+                </code>
+
+            </div>
+            <div class="explicacao">
+                <h2>Explicação</h2>
+                <code style="font-size: 17px;"><br>
+                    O Código pede 3 notas ao usuário, guarda cada uma em um vetor, e depois mostra na tela apenas as notas que forem <span style="color: red; font-size: 20px;">iguais ou superiores</span> a 7,5
+                </code>
+            </div>
+            <!--Textarea que comportará o código que sera visualizado e executado-->
+
+            <div class="txtarea">
+                <center>
+
+                    <!--Formulário que conterá um componente textarea que, por sua vez
+                        permitirá inserir os códigos que serão visualizados e executados 
+                        na página.-->
+
+                    <form>
+                        <br>
+
+                        <!--Abrindo o componente textarea que, por sua vez, conterá
+                        os elementos que serão visualizados e executados na página.-->
+                        
+                        <textarea id="fonte" cols="80" rows="30">
+
+                            <!DOCTYPE html>
+                            <html lang="pt-BR">
+                                <head>
+                                    <meta charset="UTF-8">
+                                    <title>Estrutura CASO (switch() - Atividade 1)</title>
+
+                                    <style>
+                                        section{
+                                        margin-top: 0px auto;
+                                        }
+                                        .classidade{
+                                            width: 300px;
+                                            margin: 0px auto;
+                                            font-weight: bold;
+                                            margin-bottom: 10px;
+                                        }
+                                        .classidade input{
+                                            margin: 5px auto;
+                                            width: 100%;
+                                            padding: 5px 0;
+                                        }
+                                        .classidade button{
+                                            width: 30%;
+                                            margin: 0 10%;
+                                            background-color: #b1ccf5;
+                                            font-weight: bold;
+                                            font-size: 16px;
+                                        }
+                                        label{
+                                            float: left;
+                                        }
+                                        h2{
+                                            text-align: center;
+                                            margin-top: 0px;
+                                            margin-bottom: 10px;
+                                            font-size: 50px;
+                                        }
+                                        #resultado-tabuada{
+                                            display: flex;
+                                            flex-direction: column;
+                                            gap: 6px;
+                                            max-width: 300px;
+                                            margin: 20px auto 0;
+                                        }
+
+                                        .linha-tabuada{
+                                            display: flex;
+                                            justify-content: space-between;
+                                            align-items: center;
+                                            background-color: #eaf1fc;
+                                            border-left: 4px solid #b1ccf5;
+                                            border-radius: 8px;
+                                            padding: 8px 14px;
+                                            font-size: 16px;
+                                        }
+
+                                        .resultado-num{
+                                            font-weight: bold;
+                                            font-size: 20px;
+                                            color: #1a5fb4;
+                                        }
+                                    </style>
+
+                                </head>
+                                <body>
+                                    <section>
+                                        <h2>Notas maiores que 7.5</h2>
+                                        <font face="arial">
+                                            <form name="frmidade" action="#" method="get" onsubmit="return validaFormulario()">
+                                                <fieldset class="classidade">
+                                                    <br><br>
+                                                    <center><button type="submit">iniciar</button></center>
+                                                </fieldset>
+                                            </form>
+                                        </font>
+                                        <div id="resultado-tabuada"></div>
+                                    </section>
+                                </body>
+                                <script>
+                                function validaFormulario()
+                                {
+                                    let i;
+                                    let notas=[];
+                                    let saida = document.getElementById('resultado-tabuada');
+                                    for(i = 0; i<3; i++)
+                                    {
+                                        notas[i]= parseFloat(prompt("Digite a nota: "));
+                                        saida.innerHTML +=  `
+                                                                    <div class="linha-tabuada">
+                                                                        <span>A nota informada para a posição ${i} é: </span>
+                                                                        <span class="resultado-num">${notas[i]}</span>
+                                                                    </div>
+                                                                `
+                                    }
+                                    saida.innerHTML +=  `
+                                                                    <div class="linha-tabuada">
+                                                                        <span>Notas iguais ou superior do que 7,5:</span>
+                                                                    </div>
+                                                                `
+
+                                    for(i = 0; i<3; i++)
+                                    {
+                                        if(notas[i]>=7.5)
+                                        {
+                                            saida.innerHTML +=  `
+                                                                    <div class="linha-tabuada">
+                                                                        <span class="resultado-num">${notas[i]}</span>
+                                                                    </div>
+                                                                `
+                                        }
+                                    }
+                                    return false;
+                                }
+                                </script>
+                            </html>
+                            
+                        </textarea><!--Finalizando o componente textarea-->
+                        <br><br>
+
+                        
+                        <iframe id="resultado"></iframe>
+                        <br>
+                        <input type="button" value="Testar sua página" onclick="testar()"> 
+                    </form>
+                    </center>
+            </div>
+        </div>
+       
+        <script src="../../../js/if.js"></script>
+        <script src="../../../js/menu.js"></script>    
+       <script src="../../../js/submenu.js"></script>
+</body>
+<footer>Copyright &copy; Eric K. Chagas</footer>
+</html>
